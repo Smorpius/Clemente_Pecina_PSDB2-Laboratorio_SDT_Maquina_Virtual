@@ -1,1 +1,1 @@
-# Mi-copia-Laboratorio_Compiladores_SDT_Maquina_Virtual_Pila
+# Clemente_Pecina_PSDB2_Laboratorio_SDT_Maquina_Virtual
